@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/master.swiftdeps"
+  },
+  "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidget.swift": {
+    "dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget.d",
+    "object": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget.swift.o",
+    "swiftmodule": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget~partial.swiftmodule",
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget.swiftdeps",
+    "diagnostics": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget.dia"
+  },
+  "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetBundle.swift": {
+    "dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle.d",
+    "object": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle.swift.o",
+    "swiftmodule": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle~partial.swiftmodule",
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle.swiftdeps",
+    "diagnostics": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle.dia"
+  },
+  "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetEntry.swift": {
+    "dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry.d",
+    "object": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry.swift.o",
+    "swiftmodule": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry~partial.swiftmodule",
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry.swiftdeps",
+    "diagnostics": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry.dia"
+  },
+  "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetTimelineProvider.swift": {
+    "dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider.d",
+    "object": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider.swift.o",
+    "swiftmodule": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider~partial.swiftmodule",
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider.swiftdeps",
+    "diagnostics": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider.dia"
+  }
+}

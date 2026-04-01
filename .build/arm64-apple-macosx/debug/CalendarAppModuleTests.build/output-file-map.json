@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModuleTests.build/master.swiftdeps"
+  },
+  "/Users/hyeonji/Desktop/calendar/Tests/DomainTests/MonthModelTests.swift": {
+    "dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModuleTests.build/MonthModelTests.d",
+    "object": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModuleTests.build/MonthModelTests.swift.o",
+    "swiftmodule": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModuleTests.build/MonthModelTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModuleTests.build/MonthModelTests.swiftdeps",
+    "diagnostics": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModuleTests.build/MonthModelTests.dia"
+  }
+}

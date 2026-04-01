@@ -1,0 +1,746 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.CalendarAppModule-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/sources",
+      "importPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/App/AppDependencies.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/App/CalendarApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/App/CalendarAppEntry.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/CreateEventUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/DeleteEventUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/LoadMonthUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/LoadWidgetDataUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/UpdateEventUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/CalendarEvent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/DateRange.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/EventStoreProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/MonthModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/LocalEventRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/SharedStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/WidgetDataBridge.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthEventLayout.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/EventCreate/EventDetailSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/UI/Theme/CalendarDesignTokens.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CalendarAppModule",
+      "moduleOutputPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules/CalendarAppModule.swiftmodule",
+      "objects" : [
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/AppDependencies.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarApp.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarAppEntry.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CreateEventUseCase.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/DeleteEventUseCase.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/LoadMonthUseCase.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/LoadWidgetDataUseCase.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/UpdateEventUseCase.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarEvent.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/DateRange.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/EventStoreProtocol.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/MonthModel.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/LocalEventRepository.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/SharedStorage.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/WidgetDataBridge.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthEventLayout.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthState.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthView.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthViewModel.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/EventDetailSheet.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/QuickCreateSheet.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/QuickCreateViewModel.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarDesignTokens.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/include/CalendarAppModule-Swift.h",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "calendar"
+      ],
+      "outputFileMapPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/AppDependencies.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarAppEntry.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CreateEventUseCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/DeleteEventUseCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/LoadMonthUseCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/LoadWidgetDataUseCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/UpdateEventUseCase.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarEvent.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/DateRange.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/EventStoreProtocol.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/MonthModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/LocalEventRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/SharedStorage.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/WidgetDataBridge.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthEventLayout.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarMonthViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/EventDetailSheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/QuickCreateSheet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/QuickCreateViewModel.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/CalendarDesignTokens.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules/CalendarAppModule.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/hyeonji/Desktop/calendar/App/AppDependencies.swift",
+        "/Users/hyeonji/Desktop/calendar/App/CalendarApp.swift",
+        "/Users/hyeonji/Desktop/calendar/App/CalendarAppEntry.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Application/CreateEventUseCase.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Application/DeleteEventUseCase.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Application/LoadMonthUseCase.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Application/LoadWidgetDataUseCase.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Application/UpdateEventUseCase.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Domain/CalendarEvent.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Domain/DateRange.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Domain/EventStoreProtocol.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Domain/MonthModel.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/LocalEventRepository.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/SharedStorage.swift",
+        "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/WidgetDataBridge.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthEventLayout.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthState.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthView.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthViewModel.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/EventCreate/EventDetailSheet.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateSheet.swift",
+        "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateViewModel.swift",
+        "/Users/hyeonji/Desktop/calendar/UI/Theme/CalendarDesignTokens.swift"
+      ],
+      "tempsPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.CalendarWidgetModule-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/sources",
+      "importPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidget.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetBundle.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetEntry.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetTimelineProvider.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules/CalendarAppModule.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "CalendarWidgetModule",
+      "moduleOutputPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules/CalendarWidgetModule.swiftmodule",
+      "objects" : [
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry.swift.o",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j16",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/include/CalendarWidgetModule-Swift.h",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "calendar"
+      ],
+      "outputFileMapPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidget.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetBundle.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetEntry.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/CalendarWidgetTimelineProvider.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules/CalendarWidgetModule.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidget.swift",
+        "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetBundle.swift",
+        "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetEntry.swift",
+        "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetTimelineProvider.swift"
+      ],
+      "tempsPath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "CalendarAppModule" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CalendarAppModule",
+      "-package-name",
+      "calendar",
+      "-c",
+      "/Users/hyeonji/Desktop/calendar/App/AppDependencies.swift",
+      "/Users/hyeonji/Desktop/calendar/App/CalendarApp.swift",
+      "/Users/hyeonji/Desktop/calendar/App/CalendarAppEntry.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Application/CreateEventUseCase.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Application/DeleteEventUseCase.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Application/LoadMonthUseCase.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Application/LoadWidgetDataUseCase.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Application/UpdateEventUseCase.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Domain/CalendarEvent.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Domain/DateRange.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Domain/EventStoreProtocol.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Domain/MonthModel.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/LocalEventRepository.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/SharedStorage.swift",
+      "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/WidgetDataBridge.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthEventLayout.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthState.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthView.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthViewModel.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/EventCreate/EventDetailSheet.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateSheet.swift",
+      "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateViewModel.swift",
+      "/Users/hyeonji/Desktop/calendar/UI/Theme/CalendarDesignTokens.swift",
+      "-I",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/include/CalendarAppModule-Swift.h",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "calendar",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ],
+    "CalendarWidgetModule" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "CalendarWidgetModule",
+      "-package-name",
+      "calendar",
+      "-c",
+      "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidget.swift",
+      "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetBundle.swift",
+      "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetEntry.swift",
+      "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetTimelineProvider.swift",
+      "-I",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j16",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/include/CalendarWidgetModule-Swift.h",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "calendar",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "CalendarAppModule" : [
+
+    ],
+    "CalendarWidgetModule" : [
+      "CalendarAppModule"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/App/AppDependencies.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/App/CalendarApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/App/CalendarAppEntry.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/CreateEventUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/DeleteEventUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/LoadMonthUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/LoadWidgetDataUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Application/UpdateEventUseCase.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/CalendarEvent.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/DateRange.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/EventStoreProtocol.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Domain/MonthModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/LocalEventRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/SharedStorage.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Core/Infrastructure/WidgetDataBridge.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthEventLayout.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/CalendarMonth/CalendarMonthViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/EventCreate/EventDetailSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateSheet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Features/EventCreate/QuickCreateViewModel.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/UI/Theme/CalendarDesignTokens.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarAppModule.build/sources"
+    },
+    "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidget.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetBundle.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetEntry.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/hyeonji/Desktop/calendar/Widget/CalendarWidgetExtension/CalendarWidgetTimelineProvider.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarWidgetModule.build/sources"
+    },
+    "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

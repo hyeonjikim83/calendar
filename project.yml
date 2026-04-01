@@ -1,0 +1,77 @@
+name: Calendar
+options:
+  deploymentTarget:
+    iOS: 17.0
+configs:
+  Debug: debug
+  Release: release
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    PRODUCT_BUNDLE_IDENTIFIER: com.hyeonji.calendar
+targets:
+  CalendarApp:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: App
+      - path: Core
+      - path: Features
+      - path: UI
+    info:
+      path: App/Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hyeonji.calendar.app
+        INFOPLIST_KEY_CFBundleDisplayName: Calendar
+        GENERATE_INFOPLIST_FILE: false
+        CODE_SIGN_ENTITLEMENTS: App/CalendarApp.entitlements
+    dependencies:
+      - target: CalendarWidgetExtension
+
+  CalendarWidgetExtension:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Widget/CalendarWidgetExtension
+      - path: Core/Domain
+      - path: Core/Application/LoadWidgetDataUseCase.swift
+      - path: Core/Infrastructure/SharedStorage.swift
+      - path: Core/Infrastructure/LocalEventRepository.swift
+      - path: Core/Infrastructure/WidgetDataBridge.swift
+    info:
+      path: Widget/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hyeonji.calendar.app.widget
+        INFOPLIST_KEY_CFBundleDisplayName: Calendar Widget
+        GENERATE_INFOPLIST_FILE: false
+        SKIP_INSTALL: true
+        CODE_SIGN_ENTITLEMENTS: Widget/CalendarWidgetExtension.entitlements
+    dependencies: []
+
+  CalendarTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Tests
+    info:
+      path: Tests/Info.plist
+      properties:
+        CFBundleShortVersionString: 1.0
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hyeonji.calendar.tests
+        GENERATE_INFOPLIST_FILE: false
+    dependencies:
+      - target: CalendarApp

@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.build/master.swiftdeps"
+  },
+  "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.build/runner.d",
+    "object": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/hyeonji/Desktop/calendar/.build/arm64-apple-macosx/debug/CalendarScaffoldPackageTests.build/runner.dia"
+  }
+}

@@ -1,0 +1,731 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		023671C6C20D2C9DFC863B80 /* CalendarMonthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD697309B30125F7882FEEC /* CalendarMonthView.swift */; };
+		02AA7C03519960EB140B91A4 /* UpdateEventUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44BC57EDFD3194498101DBEF /* UpdateEventUseCase.swift */; };
+		09B06C97D11F9BE1721D911B /* CalendarMonthEventLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ECAA3EC02BBDFE091FCA6F1 /* CalendarMonthEventLayoutTests.swift */; };
+		127AB9A043F2E110823D51B4 /* CalendarWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0681395EC5084DA21E86AD4 /* CalendarWidget.swift */; };
+		14A4806463D2E257B214582D /* CalendarMonthEventLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDA2B5B503AB94C8182BAE11 /* CalendarMonthEventLayout.swift */; };
+		14C2425672ED2EA7AC9A416E /* LoadWidgetDataUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B130AB7D44832DE8EA536EB /* LoadWidgetDataUseCase.swift */; };
+		15806ED50621054A9BE42336 /* DateRange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8939AFB5D99D2E21CB6A9906 /* DateRange.swift */; };
+		1F163BBBA2FBB8D04BD75180 /* LocalEventRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E087534A5100E5446C19DC58 /* LocalEventRepository.swift */; };
+		25C7DD72DD73F25D4BA5F3D3 /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63FD8442BFC1F33B9AACFAA8 /* CalendarEvent.swift */; };
+		2D26C1DCAA3E3C87E3FA2AAE /* DateRange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8939AFB5D99D2E21CB6A9906 /* DateRange.swift */; };
+		33955B3CEFF51FD5C042AC64 /* EventStoreProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0902210BDE4B252B4E4280E0 /* EventStoreProtocol.swift */; };
+		342880E0AED73A44965AFF19 /* MonthModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32C708D6D5CF8E74B6383FF1 /* MonthModelTests.swift */; };
+		357630A65435AD56BE0B79A6 /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A2D34A2B40DC99A8B3CE93 /* SharedStorage.swift */; };
+		369E5521920DB5519230480B /* CreateEventUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CF7140C519D0993DB1ED2ED /* CreateEventUseCase.swift */; };
+		3C661E9E9A55FE3D3C61DB96 /* CalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26BA33670BD08AA234FAEE04 /* CalendarApp.swift */; };
+		5370E3A2F4B53900377D0217 /* QuickCreateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34A75572FCA7A1B44DD2ED72 /* QuickCreateViewModel.swift */; };
+		572BA711CFFA70896CFCF59D /* CalendarMonthState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66FC513E6AAD73E74830F2 /* CalendarMonthState.swift */; };
+		7627B8CA80911B41B62D031E /* CalendarWidgetTimelineProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A605C3D611E993B97C47048 /* CalendarWidgetTimelineProvider.swift */; };
+		7E5F16BDB12A2B54F393234B /* LoadMonthUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AA153867CF1F32F2D713068 /* LoadMonthUseCase.swift */; };
+		84F01635585D0697A5E7A3B6 /* LocalEventRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = E087534A5100E5446C19DC58 /* LocalEventRepository.swift */; };
+		A91A4BEA1C719183CA5E7E3D /* LoadWidgetDataUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B130AB7D44832DE8EA536EB /* LoadWidgetDataUseCase.swift */; };
+		A98D6F204CDDDECEBE9F5DEA /* QuickCreateSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 240ADCB9728C72348A9BE01D /* QuickCreateSheet.swift */; };
+		AA5B9798D693E0236D8835E2 /* EventStoreProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0902210BDE4B252B4E4280E0 /* EventStoreProtocol.swift */; };
+		BB0D3211C368182DAF85FC86 /* MonthModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A77F1A340E59FCE68ABF96 /* MonthModel.swift */; };
+		C26CC9C2611F3FE97B5F0FAF /* DeleteEventUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859EA62F12B3F756260AE866 /* DeleteEventUseCase.swift */; };
+		CE50C663792C6FD4B91C3925 /* CalendarWidgetEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 390F24AD0F793797F4EC9D5C /* CalendarWidgetEntry.swift */; };
+		CF694843E5155C25F236C1FB /* WidgetDataBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584B6BDB18AC005D89B0231F /* WidgetDataBridge.swift */; };
+		D4EEF6CF4E0D368A64F3F064 /* CalendarDesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5B0C070EBC1022C1EDF4763 /* CalendarDesignTokens.swift */; };
+		D57BCE7421024FEF2C7530C6 /* MonthModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49A77F1A340E59FCE68ABF96 /* MonthModel.swift */; };
+		D5A30CF1E9A79B5EF0703874 /* CalendarAppEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = A93C04E3D2A25D3611361F14 /* CalendarAppEntry.swift */; };
+		D6382AAB06142FDC007CE198 /* CalendarWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C1B6699D5BBDFDFAABB01FBB /* CalendarWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DC57F2119F6E81BDBCAB4B4D /* WidgetDataBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 584B6BDB18AC005D89B0231F /* WidgetDataBridge.swift */; };
+		DC7BD6721BE4C7257A95C953 /* AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8453FA7DFD4F46AA30D5A9A5 /* AppDependencies.swift */; };
+		DD4579E1E320280C23030C00 /* CalendarMonthViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D166EAFC3ED7D6315C8FEED4 /* CalendarMonthViewModelTests.swift */; };
+		DEA2D4432AE9B9EBBA4EA818 /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61A2D34A2B40DC99A8B3CE93 /* SharedStorage.swift */; };
+		E19D0E4FFF91898CAF3D2337 /* EventDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0D78A7D6D53F9719D6459C2 /* EventDetailSheet.swift */; };
+		E1D7CD0B2BC64F0BAF6727FB /* CalendarEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63FD8442BFC1F33B9AACFAA8 /* CalendarEvent.swift */; };
+		E2E8A9AA0A193C388BEE7E23 /* CalendarWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4274655301962272784E3ECE /* CalendarWidgetBundle.swift */; };
+		F559310E98103A27D89DAF32 /* CalendarMonthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FC6F47968CB187645E1B5D3 /* CalendarMonthViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4BC9A8E916AD37AA04D2FA7F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 572E7F2405063E561EB1DBA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B014C265D6DE599551EFAF5B;
+			remoteInfo = CalendarWidgetExtension;
+		};
+		5B2AA8DCAE6E9B7783E1551B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 572E7F2405063E561EB1DBA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 86F05F74DD422829E7238531;
+			remoteInfo = CalendarApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6B6D57FF05785E54552FE33B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D6382AAB06142FDC007CE198 /* CalendarWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		031017F6A91D7CA986C490E3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0902210BDE4B252B4E4280E0 /* EventStoreProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventStoreProtocol.swift; sourceTree = "<group>"; };
+		240ADCB9728C72348A9BE01D /* QuickCreateSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickCreateSheet.swift; sourceTree = "<group>"; };
+		26BA33670BD08AA234FAEE04 /* CalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarApp.swift; sourceTree = "<group>"; };
+		2B130AB7D44832DE8EA536EB /* LoadWidgetDataUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadWidgetDataUseCase.swift; sourceTree = "<group>"; };
+		2CF7140C519D0993DB1ED2ED /* CreateEventUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateEventUseCase.swift; sourceTree = "<group>"; };
+		2FC6F47968CB187645E1B5D3 /* CalendarMonthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonthViewModel.swift; sourceTree = "<group>"; };
+		32C708D6D5CF8E74B6383FF1 /* MonthModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthModelTests.swift; sourceTree = "<group>"; };
+		34A75572FCA7A1B44DD2ED72 /* QuickCreateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickCreateViewModel.swift; sourceTree = "<group>"; };
+		390F24AD0F793797F4EC9D5C /* CalendarWidgetEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWidgetEntry.swift; sourceTree = "<group>"; };
+		3C66FC513E6AAD73E74830F2 /* CalendarMonthState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonthState.swift; sourceTree = "<group>"; };
+		3DC19463B991EC583935E207 /* CalendarApp.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CalendarApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4274655301962272784E3ECE /* CalendarWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWidgetBundle.swift; sourceTree = "<group>"; };
+		44BC57EDFD3194498101DBEF /* UpdateEventUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateEventUseCase.swift; sourceTree = "<group>"; };
+		49839F136B43152923A9BEB2 /* CalendarApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CalendarApp.entitlements; sourceTree = "<group>"; };
+		49A77F1A340E59FCE68ABF96 /* MonthModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonthModel.swift; sourceTree = "<group>"; };
+		584B6BDB18AC005D89B0231F /* WidgetDataBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDataBridge.swift; sourceTree = "<group>"; };
+		5A605C3D611E993B97C47048 /* CalendarWidgetTimelineProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWidgetTimelineProvider.swift; sourceTree = "<group>"; };
+		61A2D34A2B40DC99A8B3CE93 /* SharedStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStorage.swift; sourceTree = "<group>"; };
+		63FD8442BFC1F33B9AACFAA8 /* CalendarEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarEvent.swift; sourceTree = "<group>"; };
+		7AA153867CF1F32F2D713068 /* LoadMonthUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadMonthUseCase.swift; sourceTree = "<group>"; };
+		8453FA7DFD4F46AA30D5A9A5 /* AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDependencies.swift; sourceTree = "<group>"; };
+		859EA62F12B3F756260AE866 /* DeleteEventUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteEventUseCase.swift; sourceTree = "<group>"; };
+		8939AFB5D99D2E21CB6A9906 /* DateRange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateRange.swift; sourceTree = "<group>"; };
+		8ECAA3EC02BBDFE091FCA6F1 /* CalendarMonthEventLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonthEventLayoutTests.swift; sourceTree = "<group>"; };
+		96135B441A8683B53BA16719 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A93C04E3D2A25D3611361F14 /* CalendarAppEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarAppEntry.swift; sourceTree = "<group>"; };
+		B0681395EC5084DA21E86AD4 /* CalendarWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWidget.swift; sourceTree = "<group>"; };
+		C1B6699D5BBDFDFAABB01FBB /* CalendarWidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = CalendarWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D166EAFC3ED7D6315C8FEED4 /* CalendarMonthViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonthViewModelTests.swift; sourceTree = "<group>"; };
+		E087534A5100E5446C19DC58 /* LocalEventRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalEventRepository.swift; sourceTree = "<group>"; };
+		E0D78A7D6D53F9719D6459C2 /* EventDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventDetailSheet.swift; sourceTree = "<group>"; };
+		E5B0C070EBC1022C1EDF4763 /* CalendarDesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarDesignTokens.swift; sourceTree = "<group>"; };
+		EDA2B5B503AB94C8182BAE11 /* CalendarMonthEventLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonthEventLayout.swift; sourceTree = "<group>"; };
+		EE5DC8529201ECDE398E5605 /* CalendarTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CalendarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FAD697309B30125F7882FEEC /* CalendarMonthView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarMonthView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		03E09ED4C7CC1D20C9F733C7 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				538D813D8461C192E017BF00 /* Theme */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		096E3FA0E49E53D4A2888E28 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				80D7AD7E1B118789B84B9ED2 /* CalendarMonth */,
+				820A66FA0CDAE89F6CEFB48C /* EventCreate */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		1CE0B5C8BDD7D9B98FBD1D64 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				63FD8442BFC1F33B9AACFAA8 /* CalendarEvent.swift */,
+				8939AFB5D99D2E21CB6A9906 /* DateRange.swift */,
+				0902210BDE4B252B4E4280E0 /* EventStoreProtocol.swift */,
+				49A77F1A340E59FCE68ABF96 /* MonthModel.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		211BF070E0B309450CB35CE4 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				031017F6A91D7CA986C490E3 /* Info.plist */,
+				29397388334A46A2FC82F54B /* CalendarMonth */,
+				3DFC3AE69E81D9F7F0DE8488 /* DomainTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		29397388334A46A2FC82F54B /* CalendarMonth */ = {
+			isa = PBXGroup;
+			children = (
+				8ECAA3EC02BBDFE091FCA6F1 /* CalendarMonthEventLayoutTests.swift */,
+				D166EAFC3ED7D6315C8FEED4 /* CalendarMonthViewModelTests.swift */,
+			);
+			path = CalendarMonth;
+			sourceTree = "<group>";
+		};
+		3DFC3AE69E81D9F7F0DE8488 /* DomainTests */ = {
+			isa = PBXGroup;
+			children = (
+				32C708D6D5CF8E74B6383FF1 /* MonthModelTests.swift */,
+			);
+			path = DomainTests;
+			sourceTree = "<group>";
+		};
+		504A466D37423A1DE6051F4C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3DC19463B991EC583935E207 /* CalendarApp.app */,
+				EE5DC8529201ECDE398E5605 /* CalendarTests.xctest */,
+				C1B6699D5BBDFDFAABB01FBB /* CalendarWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		538D813D8461C192E017BF00 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				E5B0C070EBC1022C1EDF4763 /* CalendarDesignTokens.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		5BC218DF915B9033BCF4969F /* CalendarWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				B0681395EC5084DA21E86AD4 /* CalendarWidget.swift */,
+				4274655301962272784E3ECE /* CalendarWidgetBundle.swift */,
+				390F24AD0F793797F4EC9D5C /* CalendarWidgetEntry.swift */,
+				5A605C3D611E993B97C47048 /* CalendarWidgetTimelineProvider.swift */,
+			);
+			name = CalendarWidgetExtension;
+			path = Widget/CalendarWidgetExtension;
+			sourceTree = "<group>";
+		};
+		5F2D29335C60675DCB9B40DB /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				2CF7140C519D0993DB1ED2ED /* CreateEventUseCase.swift */,
+				859EA62F12B3F756260AE866 /* DeleteEventUseCase.swift */,
+				7AA153867CF1F32F2D713068 /* LoadMonthUseCase.swift */,
+				2B130AB7D44832DE8EA536EB /* LoadWidgetDataUseCase.swift */,
+				44BC57EDFD3194498101DBEF /* UpdateEventUseCase.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		710E07D41D15C9F0E693CA36 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				8453FA7DFD4F46AA30D5A9A5 /* AppDependencies.swift */,
+				49839F136B43152923A9BEB2 /* CalendarApp.entitlements */,
+				26BA33670BD08AA234FAEE04 /* CalendarApp.swift */,
+				A93C04E3D2A25D3611361F14 /* CalendarAppEntry.swift */,
+				96135B441A8683B53BA16719 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		80D7AD7E1B118789B84B9ED2 /* CalendarMonth */ = {
+			isa = PBXGroup;
+			children = (
+				EDA2B5B503AB94C8182BAE11 /* CalendarMonthEventLayout.swift */,
+				3C66FC513E6AAD73E74830F2 /* CalendarMonthState.swift */,
+				FAD697309B30125F7882FEEC /* CalendarMonthView.swift */,
+				2FC6F47968CB187645E1B5D3 /* CalendarMonthViewModel.swift */,
+			);
+			path = CalendarMonth;
+			sourceTree = "<group>";
+		};
+		820A66FA0CDAE89F6CEFB48C /* EventCreate */ = {
+			isa = PBXGroup;
+			children = (
+				E0D78A7D6D53F9719D6459C2 /* EventDetailSheet.swift */,
+				240ADCB9728C72348A9BE01D /* QuickCreateSheet.swift */,
+				34A75572FCA7A1B44DD2ED72 /* QuickCreateViewModel.swift */,
+			);
+			path = EventCreate;
+			sourceTree = "<group>";
+		};
+		99FE590CF614FD3B1BC235A0 = {
+			isa = PBXGroup;
+			children = (
+				710E07D41D15C9F0E693CA36 /* App */,
+				5BC218DF915B9033BCF4969F /* CalendarWidgetExtension */,
+				D397EAC989EBF5943F3384B1 /* Core */,
+				096E3FA0E49E53D4A2888E28 /* Features */,
+				211BF070E0B309450CB35CE4 /* Tests */,
+				03E09ED4C7CC1D20C9F733C7 /* UI */,
+				504A466D37423A1DE6051F4C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A28DCF9A289E80ED30650D0F /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				E087534A5100E5446C19DC58 /* LocalEventRepository.swift */,
+				61A2D34A2B40DC99A8B3CE93 /* SharedStorage.swift */,
+				584B6BDB18AC005D89B0231F /* WidgetDataBridge.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		D397EAC989EBF5943F3384B1 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				5F2D29335C60675DCB9B40DB /* Application */,
+				1CE0B5C8BDD7D9B98FBD1D64 /* Domain */,
+				A28DCF9A289E80ED30650D0F /* Infrastructure */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1FE9A76EA43315B375FD33FD /* CalendarTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CFE22DE660CCDDF0A1E60AD /* Build configuration list for PBXNativeTarget "CalendarTests" */;
+			buildPhases = (
+				A7C8D80E1800948F7F98A719 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C683AFDCCE85373A28CF4576 /* PBXTargetDependency */,
+			);
+			name = CalendarTests;
+			packageProductDependencies = (
+			);
+			productName = CalendarTests;
+			productReference = EE5DC8529201ECDE398E5605 /* CalendarTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		86F05F74DD422829E7238531 /* CalendarApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D96EA2B4909EF1431C3E0B2F /* Build configuration list for PBXNativeTarget "CalendarApp" */;
+			buildPhases = (
+				C4C54ECA15A82BD7B2FF984F /* Sources */,
+				6B6D57FF05785E54552FE33B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				27067ED29CEBA1D625917C8A /* PBXTargetDependency */,
+			);
+			name = CalendarApp;
+			packageProductDependencies = (
+			);
+			productName = CalendarApp;
+			productReference = 3DC19463B991EC583935E207 /* CalendarApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B014C265D6DE599551EFAF5B /* CalendarWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F27ACDC61B48292FD5B7E0CC /* Build configuration list for PBXNativeTarget "CalendarWidgetExtension" */;
+			buildPhases = (
+				DA60A9FEAC3D11B1C8179D47 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CalendarWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = CalendarWidgetExtension;
+			productReference = C1B6699D5BBDFDFAABB01FBB /* CalendarWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		572E7F2405063E561EB1DBA8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = DA46F738AEC5CD7FEF4B9DC0 /* Build configuration list for PBXProject "Calendar" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 99FE590CF614FD3B1BC235A0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 504A466D37423A1DE6051F4C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				86F05F74DD422829E7238531 /* CalendarApp */,
+				1FE9A76EA43315B375FD33FD /* CalendarTests */,
+				B014C265D6DE599551EFAF5B /* CalendarWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A7C8D80E1800948F7F98A719 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09B06C97D11F9BE1721D911B /* CalendarMonthEventLayoutTests.swift in Sources */,
+				DD4579E1E320280C23030C00 /* CalendarMonthViewModelTests.swift in Sources */,
+				342880E0AED73A44965AFF19 /* MonthModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4C54ECA15A82BD7B2FF984F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DC7BD6721BE4C7257A95C953 /* AppDependencies.swift in Sources */,
+				3C661E9E9A55FE3D3C61DB96 /* CalendarApp.swift in Sources */,
+				D5A30CF1E9A79B5EF0703874 /* CalendarAppEntry.swift in Sources */,
+				D4EEF6CF4E0D368A64F3F064 /* CalendarDesignTokens.swift in Sources */,
+				25C7DD72DD73F25D4BA5F3D3 /* CalendarEvent.swift in Sources */,
+				14A4806463D2E257B214582D /* CalendarMonthEventLayout.swift in Sources */,
+				572BA711CFFA70896CFCF59D /* CalendarMonthState.swift in Sources */,
+				023671C6C20D2C9DFC863B80 /* CalendarMonthView.swift in Sources */,
+				F559310E98103A27D89DAF32 /* CalendarMonthViewModel.swift in Sources */,
+				369E5521920DB5519230480B /* CreateEventUseCase.swift in Sources */,
+				2D26C1DCAA3E3C87E3FA2AAE /* DateRange.swift in Sources */,
+				C26CC9C2611F3FE97B5F0FAF /* DeleteEventUseCase.swift in Sources */,
+				E19D0E4FFF91898CAF3D2337 /* EventDetailSheet.swift in Sources */,
+				33955B3CEFF51FD5C042AC64 /* EventStoreProtocol.swift in Sources */,
+				7E5F16BDB12A2B54F393234B /* LoadMonthUseCase.swift in Sources */,
+				14C2425672ED2EA7AC9A416E /* LoadWidgetDataUseCase.swift in Sources */,
+				84F01635585D0697A5E7A3B6 /* LocalEventRepository.swift in Sources */,
+				BB0D3211C368182DAF85FC86 /* MonthModel.swift in Sources */,
+				A98D6F204CDDDECEBE9F5DEA /* QuickCreateSheet.swift in Sources */,
+				5370E3A2F4B53900377D0217 /* QuickCreateViewModel.swift in Sources */,
+				DEA2D4432AE9B9EBBA4EA818 /* SharedStorage.swift in Sources */,
+				02AA7C03519960EB140B91A4 /* UpdateEventUseCase.swift in Sources */,
+				DC57F2119F6E81BDBCAB4B4D /* WidgetDataBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA60A9FEAC3D11B1C8179D47 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1D7CD0B2BC64F0BAF6727FB /* CalendarEvent.swift in Sources */,
+				127AB9A043F2E110823D51B4 /* CalendarWidget.swift in Sources */,
+				E2E8A9AA0A193C388BEE7E23 /* CalendarWidgetBundle.swift in Sources */,
+				CE50C663792C6FD4B91C3925 /* CalendarWidgetEntry.swift in Sources */,
+				7627B8CA80911B41B62D031E /* CalendarWidgetTimelineProvider.swift in Sources */,
+				15806ED50621054A9BE42336 /* DateRange.swift in Sources */,
+				AA5B9798D693E0236D8835E2 /* EventStoreProtocol.swift in Sources */,
+				A91A4BEA1C719183CA5E7E3D /* LoadWidgetDataUseCase.swift in Sources */,
+				1F163BBBA2FBB8D04BD75180 /* LocalEventRepository.swift in Sources */,
+				D57BCE7421024FEF2C7530C6 /* MonthModel.swift in Sources */,
+				357630A65435AD56BE0B79A6 /* SharedStorage.swift in Sources */,
+				CF694843E5155C25F236C1FB /* WidgetDataBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		27067ED29CEBA1D625917C8A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B014C265D6DE599551EFAF5B /* CalendarWidgetExtension */;
+			targetProxy = 4BC9A8E916AD37AA04D2FA7F /* PBXContainerItemProxy */;
+		};
+		C683AFDCCE85373A28CF4576 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 86F05F74DD422829E7238531 /* CalendarApp */;
+			targetProxy = 5B2AA8DCAE6E9B7783E1551B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		45709D194083CB680DB64624 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		495F80D5217FA9FF6B07EE39 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Tests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CalendarApp.app/CalendarApp";
+			};
+			name = Debug;
+		};
+		6AE6EE21E33C7B2BD7DC70C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/CalendarWidgetExtension.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Calendar Widget";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		73885105011529E0518006C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Tests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CalendarApp.app/CalendarApp";
+			};
+			name = Release;
+		};
+		9122C46F7436441C6538B915 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/CalendarApp.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Calendar;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		97AD3F6B98925125C12BC2F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		AEF6A6BE824E15BDE2F18C7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/CalendarApp.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Calendar;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar.app;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E24AD343980D22D6F9042B64 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Widget/CalendarWidgetExtension.entitlements;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Widget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Calendar Widget";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.hyeonji.calendar.app.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7CFE22DE660CCDDF0A1E60AD /* Build configuration list for PBXNativeTarget "CalendarTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				495F80D5217FA9FF6B07EE39 /* Debug */,
+				73885105011529E0518006C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D96EA2B4909EF1431C3E0B2F /* Build configuration list for PBXNativeTarget "CalendarApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AEF6A6BE824E15BDE2F18C7B /* Debug */,
+				9122C46F7436441C6538B915 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA46F738AEC5CD7FEF4B9DC0 /* Build configuration list for PBXProject "Calendar" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45709D194083CB680DB64624 /* Debug */,
+				97AD3F6B98925125C12BC2F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F27ACDC61B48292FD5B7E0CC /* Build configuration list for PBXNativeTarget "CalendarWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E24AD343980D22D6F9042B64 /* Debug */,
+				6AE6EE21E33C7B2BD7DC70C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 572E7F2405063E561EB1DBA8 /* Project object */;
+}
